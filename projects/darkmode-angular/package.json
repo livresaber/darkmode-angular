@@ -3,7 +3,7 @@
     ".": "./src/public-api.ts"
   },
   "name": "darkmode-angular",
-  "version": "2.0.1",
+  "version": "2.0.0",
   "peerDependencies": {
     "@angular/common": "^21.2.0 || ^22.0.0",
     "@angular/core": "^21.2.0 || ^22.0.0"
