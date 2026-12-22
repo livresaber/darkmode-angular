@@ -1,8 +1,16 @@
-::ng-deep .content .btn-mode {
-  position: relative !important;
-  z-index: 1;
-}
+::ng-deep .nucleus-box.example {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
 
-::ng-deep .btn-mode.hiddenLabel {
-  display: none;
+  p {
+    margin: 0;
+  }
+
+  .btn-mode {
+    position: relative !important;
+    z-index: 1;
+    margin: 0;
+  }
 }

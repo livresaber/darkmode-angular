@@ -1,5 +1,22 @@
 <nucleus-angular-app [config]="configNucleus">
-  <nucleus-box>
+  <nucleus-box class="example" title="Default">
+    <nucleus-code language="html">{{ defaultExample }}</nucleus-code>
     <darkmode-angular />
+  </nucleus-box>
+
+  <nucleus-box class="example" title="Prop hiddenLabel">
+    <nucleus-code language="html">{{ hiddenLabelExample }}</nucleus-code>
+    <darkmode-angular [hiddenLabel]="true" />
+  </nucleus-box>
+
+  <nucleus-box class="example" title="Style modification and usage in your styles">
+    <nucleus-code language="css">{{ cssExample }}</nucleus-code>
+    <p>Create your color variables and update them with the <code>.darkmode</code> class.</p>
+  </nucleus-box>
+
+  <nucleus-box class="example" title="How it works">
+    <p>When darkmode-angular is on a page, the <code>darkmode</code> or <code>lightmode</code> class is set on the document body.</p>
+    <p>The current mode is saved in localStorage under the <code>darkmode</code> key.</p>
+    <p>Use <code>body.darkmode</code> in your styles, ideally with CSS color variables that change with the body class.</p>
   </nucleus-box>
 </nucleus-angular-app>

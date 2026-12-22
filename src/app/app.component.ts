@@ -11,6 +11,19 @@ import { ExampleComponent } from './app.example';
     standalone: false
 })
 export class AppComponent {
+  public readonly defaultExample = '<darkmode-angular />';
+  public readonly hiddenLabelExample = '<darkmode-angular [hiddenLabel]="true" />';
+  public readonly cssExample = `body {
+  --darkmode-color-primary: #dd0031;
+  --darkmode-color-secondary: #34495e;
+  --darkmode-color-text: #222;
+  --darkmode-color-background: #fff;
+}
+
+body.darkmode {
+  --darkmode-color-text: #fff;
+  --darkmode-color-background: #222;
+}`;
   public appVersion;
   public angularVersion;
   public configNucleus: {
