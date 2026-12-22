@@ -10,6 +10,18 @@ To install the component, use npm:
 npm install darkmode-angular
 ```
 
+## Compatibility
+
+| darkmode-angular | Angular |
+| --- | --- |
+| 2.x | 21.2+ / 22.x |
+| 1.x | 21.x |
+| 0.x | 18.x |
+
+Requires Node.js `^22.22.3 || ^24.15.0` (same as Angular 22) for development.
+
+Using an older Angular version? Install the matching major version, e.g. `npm install darkmode-angular@1`.
+
 ## Usage
 
 1. Import the `DarkmodeComponent` into your Angular module or component where you want to use it.
