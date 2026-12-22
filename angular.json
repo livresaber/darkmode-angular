@@ -110,20 +110,21 @@
     "darkmode-angular": {
       "projectType": "library",
       "root": "projects/darkmode-angular",
-      "sourceRoot": "projects/darkmode-angular/src",
+      "sourceRoot": "projects/darkmode-angular",
       "prefix": "lib",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/darkmode-angular/ng-package.json"
+            "tsConfig": "projects/darkmode-angular/tsconfig.lib.json",
+            "outputPath": "dist/darkmode-angular"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/darkmode-angular/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/darkmode-angular/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"
