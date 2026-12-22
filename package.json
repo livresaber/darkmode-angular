@@ -1,6 +1,6 @@
 {
   "name": "darkmode-angular",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "lucasferreiralimax (https://github.com/lucasferreiralimax)",
   "repository": "https://github.com/criar-art/darkmode-angular",
   "bugs": {
@@ -32,7 +32,7 @@
     "@angular/forms": "^22.3.4",
     "@angular/platform-browser": "^22.3.4",
     "@angular/router": "^22.3.4",
-    "nucleus-angular": "^1.0.2",
+    "nucleus-angular": "^2.0.1",
     "rxjs": "~7.8.1",
     "tslib": "^2.7.0",
     "zone.js": "~0.15.0"
@@ -54,11 +54,5 @@
     "puppeteer": "^23.6.1",
     "terser": "^5.51.4",
     "typescript": "^6.0.3"
-  },
-  "overrides": {
-    "nucleus-angular": {
-      "@angular/common": "$@angular/common",
-      "@angular/core": "$@angular/core"
-    }
   }
 }
