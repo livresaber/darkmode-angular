@@ -52,7 +52,7 @@ body.darkmode {
         },
         {
           name: 'Usage',
-          language: 'tsx',
+          language: 'typescript',
           content: ExampleComponent,
         },
       ],
